@@ -1,0 +1,1 @@
+Add links using `[link text](link URL)`, like [this](https://blog.github.com/2013-01-31-relative-links-in-markup-files/). You can also link files [relatively](README.md)
