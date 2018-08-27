@@ -3,9 +3,9 @@
 **Iskolivery is a crowdsourced school supplies courier service for UP Diliman students.**
 
 Group Number: 01
-* Aleksei Fernandez
-* Bridget Legaspi
-* Marc Teves
+* Fernandez, Aleksei
+* Legaspi, Bridget Noelle
+* Teves, Marc
 
 ***
 
