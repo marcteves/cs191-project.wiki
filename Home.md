@@ -1,6 +1,6 @@
 # Iskolivery
 
-Iskolivery is a crowdsourced school supplies courier service for UP Diliman students.
+**Iskolivery is a crowdsourced school supplies courier service for UP Diliman students.**
 
 Group Number: 01
 * Aleksei Fernandez
