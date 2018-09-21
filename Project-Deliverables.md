@@ -1,7 +1,27 @@
 # 01 - Project Documents
 # 02 - Requirements Engineering
 
-[Use Case Model](https://github.com/marcteves/cs191-project/blob/doc/doc/Group%201%20-%20Iskolivery%20-%20Use%20Case%20Model.pdf)
+[Group 1 - Iskolivery - Use Case Model.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Group%201%20-%20Iskolivery%20-%20Use%20Case%20Model.pdf)
+
+**Use Case Specifications**
+
+[Iskolivery - 1 - Manage User Record.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%201%20-%20Manage%20User%20Record.pdf)
+
+[Iskolivery - 2 - Disable User Account.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%202%20-%20Disable%20User%20Account.pdf)
+
+[Iskolivery - 3 - Update User Account Info.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%203%20-%20Update%20User%20Account%20Info.pdf)
+
+[Iskolivery - 4 - View User Account Info.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%204%20-%20View%20User%20Account%20Info.pdf)
+
+[Iskolivery - 5 - Rate Fulfiller.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%205%20-%20Rate%20Fulfiller.pdf)
+
+[Iskolivery - 6 - Complain User.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%206%20-%20Complain%20User.pdf)
+
+[Iskolivery - 7 - Manage Requests.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%207%20-%20Manage%20Requests.pdf)
+
+[Iskolivery - 8 - Manage Accepted Requests.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%208%20-%20Manage%20Accepted%20Requests.pdf)
+
+[Iskolivery - 9 - Rate Requester.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%209%20-%20Rate%20Requester.pdf)
 
 # 03 - Design Engineering
 # 04 - Software Testing
