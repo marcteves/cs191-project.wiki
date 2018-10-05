@@ -5,6 +5,9 @@
 
 [Group 1 - Iskolivery - Use Case Model.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Group%201%20-%20Iskolivery%20-%20Use%20Case%20Model.pdf)
 
+[Group 1 - Iskolivery - Analysis Model.pdf]
+(https://github.com/marcteves/cs191-project/blob/doc/doc/Group%201%20-%20Iskolivery%20-%20Analysis%20Model.pdf)
+
 **Use Case Specifications:**
 
 * [Iskolivery - 1 - Manage User Record.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%201%20-%20Manage%20User%20Record.pdf)
