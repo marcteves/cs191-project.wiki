@@ -32,4 +32,6 @@
 
 * [Iskolivery - Data Design.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Data%20Design.pdf)
 
+* [Iskolivery - Deleting a Posted Request.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Deleting%20a%20Posted%20Request.pdf)
+
 # 04 - Software Testing
