@@ -34,4 +34,6 @@
 
 * [Iskolivery - Deleting a Posted Request.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Deleting%20a%20Posted%20Request.pdf)
 
+* [Iskolivery - Posting a new request.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Posting%20a%20new%20request.pdf)
+
 # 04 - Software Testing
