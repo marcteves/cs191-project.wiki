@@ -36,4 +36,6 @@
 
 * [Iskolivery - Posting a new request.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Posting%20a%20new%20request.pdf)
 
+* [Iskolivery - Accept Request.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Accept%20Request.pdf)
+
 # 04 - Software Testing
