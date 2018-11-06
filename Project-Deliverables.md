@@ -38,4 +38,6 @@
 
 * [Iskolivery - Accept Request.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Accept%20Request.pdf)
 
+* [Iskolivery - Architectural Design.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Architectural%20Design.pdf)
+
 # 04 - Software Testing
