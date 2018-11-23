@@ -40,4 +40,6 @@
 
 * [Iskolivery - Architectural Design.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20Architectural%20Design.pdf)
 
+* [Iskolivery - UAT Test Cases.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery%20-%20UAT%20Test%20Cases.pdf)
+
 # 04 - Software Testing
