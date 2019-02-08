@@ -1,11 +1,11 @@
 # 01 - Project Documents
 [Iskolivery-RTM.ods](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery-RTM.ods)
 
-** Code Reviews **
+**Code Reviews**
 
-** Sprint Reviews **
+**Sprint Reviews**
 
-** Sprint Retrospect **
+**Sprint Retrospect**
 
 # 02 - Requirements Engineering
 
