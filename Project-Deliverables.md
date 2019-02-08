@@ -2,10 +2,13 @@
 [Iskolivery-RTM.ods](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery-RTM.ods)
 
 **Code Reviews**
+* hello
 
 **Sprint Reviews**
+* hello
 
 **Sprint Retrospect**
+* Hello
 
 # 02 - Requirements Engineering
 
