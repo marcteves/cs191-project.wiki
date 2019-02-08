@@ -4,18 +4,24 @@
 **Code Reviews**
 * [Code Review: app/controllers/sessions_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-controllers-sessions_controller.rb.pdf)
 * [Code Review: app/controllers/applications_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-controllers-application_controller.rb.pdf)
+* [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20users_controller.rb.pdf)
+* [Code Review: app/controllers/requests_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20requests_controller.rb.pdf)
 
 * [Code Review: app/models/assignments.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-models-assignment.rb.pdf)
 * [Code Review: app/models/location.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-models-location.rb.pdf)
+* [Code Review: app/models/request.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-models-request.rb.pdf)
+* [Code Review: app/models/user.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-models-user.rb.pdf)
 
 * [Code Review: db/migrate/20190207154255_change_location_to_location_id_in_assignment.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20db-migrate-change_location_to_location_id.rb.pdf)
 * [Code Review: db/migrate/20190207154255_change_fulfiller_to_fulfiller_id_in_assignment.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20db-migrate-change_fulfiller_to_fulfiller_id_in_assignment.rb.pdf)
+* [Code Review: db/migrate/20190206002630_add_admin_to_users.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20db-migrate-20190206002630_add_admin_to_users.rb.pdf)
+* [Code Review: db/migrate/20190207154240_change_requester_to_requester_id_in_assignment.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20db-migrate-20190207154240_change_requester_to_requester_id_in_assignment.rb.pdf)
 
 **Sprint Reviews**
 * [Sprint 1 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%201%20-%20Sprint%20Review%20Checklist%20-%20Iskolivery.pdf)
 
 **Sprint Retrospect**
-* Hello
+* [Sprint 1 - 4.0 Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%201%20-%20Sprint%20Retrospect.pdf)
 
 # 02 - Requirements Engineering
 
