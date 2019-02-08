@@ -21,7 +21,7 @@
 * [Sprint 1 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%201%20-%20Sprint%20Review%20Checklist%20-%20Iskolivery.pdf)
 
 **Sprint Retrospect**
-* [Sprint 1 - 4.0 Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%201%20-%20Sprint%20Retrospect.pdf)
+* [Sprint 1 - 4.0 Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%201%20-%204.0%20Sprint%20Retrospect.pdf)
 
 # 02 - Requirements Engineering
 
