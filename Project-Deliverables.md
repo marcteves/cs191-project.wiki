@@ -1,6 +1,7 @@
 # 01 - Project Documents
 [Iskolivery-RTM.ods](https://github.com/marcteves/cs191-project/blob/doc/doc/Iskolivery-RTM.ods)
 
+### Sprint 1
 **Code Reviews**
 * [Code Review: app/controllers/sessions_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-controllers-sessions_controller.rb.pdf)
 * [Code Review: app/controllers/applications_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-controllers-application_controller.rb.pdf)
@@ -22,6 +23,16 @@
 
 **Sprint Retrospect**
 * [Sprint 1 - 4.0 Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%201%20-%204.0%20Sprint%20Retrospect.pdf)
+
+###Sprint 2
+**Code Reviews**
+* [Code Review: app/controllers/sessions_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20app-controllers-sessions_controller.rb.pdf)
+* [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20users_controller.rb.pdf)
+
+* [Code Review: config/routes.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20config-routes.rb.pdf)
+
+**Sprint Reviews**
+* [Sprint 1 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Sprint%202-%20Sprint%20Review%20Checklist-Iskolivery.pdf)
 
 # 02 - Requirements Engineering
 
