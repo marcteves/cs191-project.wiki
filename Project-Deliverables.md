@@ -24,7 +24,7 @@
 **Sprint Retrospect**
 * [Sprint 1 - 4.0 Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%201%20-%204.0%20Sprint%20Retrospect.pdf)
 
-###Sprint 2
+### Sprint 2
 **Code Reviews**
 * [Code Review: app/controllers/sessions_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20app-controllers-sessions_controller.rb.pdf)
 * [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20users_controller.rb.pdf)
