@@ -29,10 +29,17 @@
 * [Code Review: app/controllers/sessions_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20app-controllers-sessions_controller.rb.pdf)
 * [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20users_controller.rb.pdf)
 
+* [Code Review: app/views/users/home.html.erb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_app-views-users-home.html.erb.pdf)
+* [Code Review: app/views/users/index.html.erb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_app-views-users-index.html.erb.pdf)
+* [Code Review: app/views/users/my_requests.html.erb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_app-views-users-my_requests.html.erb.pdf)
+
 * [Code Review: config/routes.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20config-routes.rb.pdf)
 
 **Sprint Reviews**
-* [Sprint 1 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Sprint%202-%20Sprint%20Review%20Checklist-Iskolivery.pdf)
+* [Sprint 2 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Sprint%202-%20Sprint%20Review%20Checklist-Iskolivery.pdf)
+
+**Sprint Retrospect**
+* [Sprint 2 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202%20-%20Sprint%20Retrospect.pdf)
 
 # 02 - Requirements Engineering
 
