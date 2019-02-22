@@ -27,7 +27,7 @@
 ### Sprint 2
 **Code Reviews**
 * [Code Review: app/controllers/sessions_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20app-controllers-sessions_controller.rb.pdf)
-* [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20users_controller.rb.pdf)
+* [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20users_controller.rb.pdf)
 
 * [Code Review: config/routes.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202/Code%20Review_%20config-routes.rb.pdf)
 
