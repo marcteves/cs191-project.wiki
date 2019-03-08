@@ -45,10 +45,10 @@
 **Code Reviews**
 * [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203/Code%20Review_%20app-controllers-users_controller.rb%20(1).pdf)
 * [Code Review: test/controllers/users_controller_test.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203/Code%20Review_%20test-controllers-users_controller_test.rb.pdf)
-* [Code Review_ test-controllers-requests_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20test-controllers-requests_controller_test.rb.pdf)
-* [Code Review_ test-controllers-sessions_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20test-controllers-sessions_controller_test.rb.pdf)
-* [Code Review_ app-views-users-index.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-views-users-index.html.erb.pdf)
-* [Code Review_ app-views-users-view_edit.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-views-users-view_edit.html.erb.pdf)
+* [Code Review: test-controllers-requests_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20test-controllers-requests_controller_test.rb.pdf)
+* [Code Review: test-controllers-sessions_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20test-controllers-sessions_controller_test.rb.pdf)
+* [Code Review: app-views-users-index.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-views-users-index.html.erb.pdf)
+* [Code Review: app-views-users-view_edit.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-views-users-view_edit.html.erb.pdf)
 
 **Sprint Reviews**
 * [Sprint 2 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203-%20Sprint%20Review%20Checklist-Iskolivery-2.pdf)
