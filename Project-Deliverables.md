@@ -41,15 +41,15 @@
 **Sprint Retrospect**
 * [Sprint 2 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%202%20-%20Sprint%20Retrospect.pdf)
 
-### Sprint 2
+### Sprint 3
 **Code Reviews**
-* [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203/Code%20Review_%20users_controller.rb.pdf)
-* [Code Review: test/controllers/users_controller_test.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203/Code%20Review_%20users_controller_test.rb.pdf)
+* [Code Review: app/controllers/users_controller.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203/Code%20Review_%20app-controllers-users_controller.rb%20(1).pdf)
+* [Code Review: test/controllers/users_controller_test.rb](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203/Code%20Review_%20test-controllers-users_controller_test.rb.pdf)
 
 **Sprint Reviews**
 
 **Sprint Retrospect**
-* [Sprint 2 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203%20-%20Sprint%20Retrospect.pdf)
+* [Sprint 3 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%203/Sprint%203%20-%20Sprint%20Retrospect.pdf)
 
 # 02 - Requirements Engineering
 
