@@ -58,10 +58,14 @@
 
 ### Sprint 4
 **Code Reviews**
+* [Code Review_ test-controllers-sessions_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-controllers-sessions_controller_test.rb.pdf)
+* [Code Review_ test-controllers-users_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-controllers-users_controller_test.rb.pdf)
+* [Code Review_ test-fixtures-users.yml.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-fixtures-users.yml.pdf)
 
 **Sprint Reviews**
 
 **Sprint Retrospect**
+* [Sprint 4 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Sprint%204%20-%20Sprint%20Retrospect.pdf)
 
 # 02 - Requirements Engineering
 
