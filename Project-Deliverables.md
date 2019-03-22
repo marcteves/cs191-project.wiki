@@ -58,9 +58,9 @@
 
 ### Sprint 4
 **Code Reviews**
-* [Code Review_ test-controllers-sessions_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-controllers-sessions_controller_test.rb.pdf)
-* [Code Review_ test-controllers-users_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-controllers-users_controller_test.rb.pdf)
-* [Code Review_ test-fixtures-users.yml.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-fixtures-users.yml.pdf)
+* [Code Review: test-controllers-sessions_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-controllers-sessions_controller_test.rb.pdf)
+* [Code Review: test-controllers-users_controller_test.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-controllers-users_controller_test.rb.pdf)
+* [Code Review: test-fixtures-users.yml.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20test-fixtures-users.yml.pdf)
 
 **Sprint Reviews**
 
