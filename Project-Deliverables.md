@@ -66,7 +66,7 @@
 * [Code Review: db-migrate-20190320132558_add_enabled_to_user.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20db-migrate-20190320132558_add_enabled_to_user.rb.pdf)
 
 **Sprint Reviews**
-* [Sprint 4 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Sprint%204-%20Sprint%20Review%20Checklist-Iskolivery-2.pdf)
+* [Sprint 4 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Sprint%204-%20Sprint%20Review%20Checklist-Iskolivery.pdf)
 
 **Sprint Retrospect**
 * [Sprint 4 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Sprint%204%20-%20Sprint%20Retrospect.pdf)
