@@ -64,8 +64,8 @@
 * [Code Review: app-controllers-users_controller.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20app-controllers-users_controller.rb%20(2).pdf)
 * [Code Review: config-routes.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20config-routes.rb.pdf)
 * [Code Review: db-migrate-20190320132558_add_enabled_to_user.rb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20db-migrate-20190320132558_add_enabled_to_user.rb.pdf)
-* [Code Review_ app-views-users-index.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20app-views-users-index.html.erb.pdf)
-* [Code Review_ app-views-users-view_edit.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20app-views-users-view_edit.html.erb.pdf)
+* [Code Review: app-views-users-index.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20app-views-users-index.html.erb.pdf)
+* [Code Review: app-views-users-view_edit.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Code%20Review_%20app-views-users-view_edit.html.erb.pdf)
 
 **Sprint Reviews**
 * [Sprint 4 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%204/Sprint%204-%20Sprint%20Review%20Checklist-Iskolivery.pdf)
@@ -75,11 +75,13 @@
 
 ### Sprint 5
 **Code Reviews**
+* [Code Review:app-views-users-_active_accepted_request.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_app-views-users-_active_accepted_request.html.erb.pdf)
+* [Code Review:app-views-users-_active_pending_request.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_app-views-users-_active_pending_request.html.erb.pdf)
 
 **Sprint Reviews**
 
 **Sprint Retrospect**
-
+* [Sprint 5 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%205%20-%20Sprint%20Retrospect.pdf)
 # 02 - Requirements Engineering
 
 [Group 1 - Iskolivery - Use Case Model.pdf](https://github.com/marcteves/cs191-project/blob/doc/doc/Group%201%20-%20Iskolivery%20-%20Use%20Case%20Model.pdf)
