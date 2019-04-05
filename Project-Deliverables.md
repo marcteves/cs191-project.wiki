@@ -82,7 +82,7 @@
 
 
 **Sprint Reviews**
-*[Sprint 4 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%205-%20Sprint%20Review%20Checklist-Iskolivery.pdf)
+* [Sprint 4 - Sprint Review Checklist - Iskolivery.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%205-%20Sprint%20Review%20Checklist-Iskolivery.pdf)
 
 **Sprint Retrospect**
 * [Sprint 5 - Sprint Retrospect.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%205%20-%20Sprint%20Retrospect.pdf)
