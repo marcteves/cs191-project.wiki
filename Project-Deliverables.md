@@ -79,6 +79,8 @@
 * [Code Review:app-views-users-_active_pending_request.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_app-views-users-_active_pending_request.html.erb.pdf)
 * [Code Review:app-controllers-users_controllers.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-controllers-users_controller.rb%20(3).pdf)
 * [Code Review:app-controllers-users_controllers.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Code%20Review_%20app-controllers-requests_controller.rb%20(1).pdf)
+* [Code Review_ app-views-users-_accepted_request.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%205/Code%20Review_%20app-views-users-_accepted_request.html.erb.pdf)
+* [Code Review_app-views-users-home.html.erb.pdf](https://github.com/marcteves/cs191-project/blob/testing/doc/Sprint%205/Code%20Review_app-views-users-home.html.erb.pdf)
 
 
 **Sprint Reviews**
